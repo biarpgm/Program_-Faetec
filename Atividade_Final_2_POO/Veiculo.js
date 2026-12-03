@@ -7,8 +7,8 @@ export default class Veiculo {
     static totalVeiculos = 0;
 
     constructor(marca, modelo, placa, valorDiaria) {
-        this.marca = marca;
-        this.modelo = modelo;
+        this.setMarca(marca);
+        this.setModelo(modelo);
         this.setPlaca(placa);
         this.setValorDiaria(valorDiaria);
 
